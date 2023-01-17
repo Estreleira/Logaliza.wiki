@@ -1,1 +1,1 @@
-Bemvindas ao wiki do Logaliza!
+Benvindas ao wiki do Logaliza!
